@@ -13,6 +13,13 @@ build/
 
 # Local development settings
 .env
+.env.local
+.env.*.local
+
+# Security - API keys and tokens
+*.key
+*.pem
+secrets.json
 
 # Temporary files
 *.tmp
