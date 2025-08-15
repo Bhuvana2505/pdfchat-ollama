@@ -23,6 +23,7 @@ secrets.json
 
 # Temporary files
 *.tmp
+app.txt
 
 # System files
 .DS_Store
