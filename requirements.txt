@@ -10,7 +10,7 @@ filelock==3.16.1
 fsspec==2024.12.0
 gitdb==4.0.12
 GitPython==3.1.44
-huggingface-hub==0.27.1
+# Removed huggingface-hub dependency
 idna==3.10
 Jinja2==3.1.5
 jsonschema==4.23.0
@@ -36,16 +36,16 @@ regex==2024.11.6
 requests==2.32.3
 rich==13.9.4
 rpds-py==0.22.3
-safetensors==0.5.2
+# Removed safetensors dependency
 six==1.17.0
 smmap==5.0.2
 streamlit==1.41.1
 tenacity==9.0.0
-tokenizers==0.21.0
+# Removed tokenizers dependency
 toml==0.10.2
 tornado==6.4.2
 tqdm==4.67.1
-transformers==4.48.0
+# Removed transformers dependency
 typing_extensions==4.12.2
 tzdata==2024.2
 urllib3==2.3.0
